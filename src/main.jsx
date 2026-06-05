@@ -7,7 +7,7 @@ import { BrowserRouter } from 'react-router-dom';
 import App from './App';
 
 // Import Redux Store
-import store from './app/store';
+import store from './redux/store';
 
 // Import CSS Bootstrap 5 & Bootstrap Icons trước để custom.css ghi đè lên
 import 'bootstrap/dist/css/bootstrap.min.css';

@@ -3,14 +3,14 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
 import { motion } from 'framer-motion';
 import { useOnlineStatus } from '../hooks/useOnlineStatus';
-import { fetchBreedDetail } from '../features/breeds/breedThunk';
-import { setSelectedBreed } from '../features/breeds/breedSlice';
+import { fetchBreedDetail } from '../redux/breedThunk';
+import { setSelectedBreed } from '../redux/breedSlice';
 import {
   selectSelectedBreed,
   selectLoading,
   selectError,
   selectIsOffline
-} from '../features/breeds/breedSelectors';
+} from '../redux/breedSelectors';
 
 // Components
 import LoadingSpinner from '../components/LoadingSpinner';

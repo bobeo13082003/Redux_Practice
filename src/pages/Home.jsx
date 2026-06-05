@@ -2,12 +2,12 @@ import React, { useEffect } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { motion } from 'framer-motion';
 import { useOnlineStatus } from '../hooks/useOnlineStatus';
-import { fetchBreeds } from '../features/breeds/breedThunk';
+import { fetchBreeds } from '../redux/breedThunk';
 import {
   setOnlineStatus,
   setSelectedBreed,
   setCurrentPage
-} from '../features/breeds/breedSlice';
+} from '../redux/breedSlice';
 import {
   selectLoading,
   selectError,
@@ -17,7 +17,7 @@ import {
   selectTotalPages,
   selectCurrentPage,
   selectSelectedBreed
-} from '../features/breeds/breedSelectors';
+} from '../redux/breedSelectors';
 
 // Components
 import SearchBar from '../components/SearchBar';

@@ -1,7 +1,7 @@
 import React from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import { setSearchTerm, setSortType } from '../features/breeds/breedSlice';
-import { selectSearchTerm, selectSortType, selectFilteredBreeds } from '../features/breeds/breedSelectors';
+import { setSearchTerm, setSortType } from '../redux/breedSlice';
+import { selectSearchTerm, selectSortType, selectFilteredBreeds } from '../redux/breedSelectors';
 
 /**
  * Component SearchBar cho phép người dùng tìm kiếm và sắp xếp các giống chó.

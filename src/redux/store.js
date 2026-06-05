@@ -1,5 +1,5 @@
 import { configureStore } from '@reduxjs/toolkit';
-import breedReducer from '../features/breeds/breedSlice';
+import breedReducer from './breedSlice';
 
 /**
  * Cấu hình Redux store chính cho ứng dụng.

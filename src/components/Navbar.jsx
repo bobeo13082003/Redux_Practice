@@ -1,8 +1,8 @@
 import React from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { Link } from 'react-router-dom';
-import { toggleThemeMode } from '../features/breeds/breedSlice';
-import { selectThemeMode, selectIsOffline } from '../features/breeds/breedSelectors';
+import { toggleThemeMode } from '../redux/breedSlice';
+import { selectThemeMode, selectIsOffline } from '../redux/breedSelectors';
 
 /**
  * Component thanh điều hướng chính của ứng dụng

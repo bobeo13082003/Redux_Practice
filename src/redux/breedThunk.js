@@ -1,11 +1,11 @@
 import { createAsyncThunk } from '@reduxjs/toolkit';
-import { getAllBreeds, getBreedById } from '../../services/dogApi';
+import { getAllBreeds, getBreedById } from '../services/dogApi';
 import {
   saveBreedsToCache,
   getBreedsFromCache,
   saveTimestamp,
   getTimestamp
-} from '../../utils/cacheManager';
+} from '../utils/cacheManager';
 
 /**
  * Thunk fetchBreeds thực hiện việc tải dữ liệu giống chó.

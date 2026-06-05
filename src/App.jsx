@@ -4,8 +4,8 @@ import { useDispatch, useSelector } from 'react-redux';
 import { AnimatePresence, motion } from 'framer-motion';
 
 // Selectors & Actions
-import { selectThemeMode, selectToastMessage } from './features/breeds/breedSelectors';
-import { clearToast } from './features/breeds/breedSlice';
+import { selectThemeMode, selectToastMessage } from './redux/breedSelectors';
+import { clearToast } from './redux/breedSlice';
 
 // Components
 import Navbar from './components/Navbar';
